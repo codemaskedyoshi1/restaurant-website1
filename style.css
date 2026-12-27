@@ -1,0 +1,164 @@
+header{
+    background-color: #A75D5D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+nav{
+    display: flex;
+    justify-content: flex-end;
+}
+nav>ul{
+    display: flex;
+    gap: 20px;
+    margin: 0;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+li{
+    list-style:none ;
+    
+}
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+header a{
+    color: white;
+    text-decoration: none;
+}
+nav a:hover{
+    color: #FFC3A1;
+}
+.logo{
+    font-size:  26px;
+    font-weight: bold;
+    letter-spacing: 4px;
+}
+#home{
+    background-color: #FFC3A1;
+    text-align: center;
+    padding: 80px 30px;
+    color: #2b1d1d;
+
+
+}
+#home h1{
+    font-size:  48px;
+    margin: 0 0 15px;
+}
+#home p{
+    font-size: 18px;
+    margin: 0 0 25px;
+}
+.btn{
+    text-decoration: none;
+    background-color: #A75D5D;
+    border-radius: 5px;
+    padding: 12px 28px;
+    color: white;
+    display: inline-block;
+}
+.btn:hover{
+    background-color: #2b1d1d;
+}
+.menu-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 30px;
+}
+.dish{
+    width: 250px;
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    border: 2px solid #FFC3A1;
+    transition: border-color 0.3s ease;
+}
+.dish img{
+    object-fit: cover;
+    width: 100%;
+    height: 250px;
+    border-radius: 8px;
+}
+#menu h2{
+    text-align: center;
+    font-size: 32px;
+}
+#about{
+    padding: 60px 30px;
+
+}
+#about h2{
+    text-align: center;
+    font-size: 32px;
+}
+#about p{
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+#contact{
+    background-color: #FFF4EE;
+    padding: 60px 30px;
+}
+#contact h2{
+    text-align: center;
+    font-size: 32px;
+}
+#contact p{
+    text-align:center;
+}
+.contact-info{
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.contact-info a{
+    color: #A75D5D;
+    font-weight: bold;
+}
+footer{
+    background-color: #A75D5D;
+    color: #FFFFFF;
+    padding: 20px 30px;
+    text-align: center;
+}
+.price{
+    color: #A75D5D;
+    font-weight: bold;
+}
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    #home h1{
+        font-size: 32px;
+    }
+    #home{
+        padding: 50px 20px;
+    }
+}
+#menu{
+    padding: 60px 30px;
+    background-color: #FFF4EE;
+}
+.dish:hover{
+    background-color: #A75D5D;
+}
+.dish:hover p{
+    color: white;
+}
+.dish:hover .price{
+    color: white;
+}
+.dish:hover h3{
+    color: white;
+}
